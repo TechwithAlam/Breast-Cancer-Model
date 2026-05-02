@@ -6,23 +6,23 @@
 
 ## 📌 Overview
 
-This project compares **supervised learning** and **unsupervised learning** using a real-world medical dataset.
-It demonstrates how different machine learning approaches can be applied to the same data.
+This project demonstrates the difference between **supervised learning** and **unsupervised learning** using a real-world medical dataset.
 
 ---
 
 ## 🎯 Objective
 
-* Build a classification model using supervised learning
-* Apply clustering using unsupervised learning
-* Compare their performance and behavior
+* Build a classification model using Logistic Regression
+* Apply clustering using K-Means
+* Compare performance and behavior of both approaches
 
 ---
 
 ## 📊 Dataset
 
-* Breast Cancer dataset
-* Features: tumor characteristics (radius, texture, etc.)
+* Breast Cancer dataset from scikit-learn
+* Total samples: **569**
+* Features: **30 numerical features**
 * Target:
 
   * 0 → Malignant (cancerous)
@@ -32,58 +32,43 @@ It demonstrates how different machine learning approaches can be applied to the 
 
 ## ⚙️ Methods
 
-### 🔹 Supervised Learning
+### 🔹 Supervised Learning (Classification)
 
 * Algorithm: Logistic Regression
-* Task: Classification
-* Metrics used:
+* Train-Test Split: 80/20
 
-  * Accuracy
-  * Precision
-  * Recall
-  * F1 Score
-  * Confusion Matrix
+#### 📈 Results:
 
----
-
-### 🔹 Unsupervised Learning
-
-* Algorithm: K-Means Clustering
-* Task: Group similar data points
-* Evaluation:
-
-  * Cluster accuracy (compared with labels)
-  * Silhouette Score
+* Accuracy: **0.956**
+* Precision: **0.946**
+* Recall: **0.986**
+* F1 Score: **0.966**
 
 ---
 
-## 📈 Results
+### 🔹 Unsupervised Learning (Clustering)
 
-### ✔ Supervised Model
+* Algorithm: K-Means (k=2)
 
-* Accuracy: ~95%
-* High precision and recall
-* Reliable classification performance
+#### 📈 Results:
 
-### ✔ Unsupervised Model
-
-* K-Means accuracy: ~85–95%
-* Silhouette score indicates clustering quality
+* K-Means Accuracy: **0.854**
+* Silhouette Score: **0.697**
 
 ---
 
 ## 📊 Visualization
 
-* Scatter plot showing clusters based on selected features
+* Scatter plot of clusters using selected features
 
 ---
 
 ## 🧠 Key Insights
 
-* Supervised learning gives accurate predictions using labeled data
-* Unsupervised learning finds hidden patterns without labels
+* Supervised learning provides accurate predictions using labeled data
+* Unsupervised learning identifies patterns without labels
 * Logistic Regression performs better for classification tasks
-* K-Means provides useful grouping but is less reliable than supervised models
+* K-Means gives approximate grouping but is less reliable
 
 ---
 
